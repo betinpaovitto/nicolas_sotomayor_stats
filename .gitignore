@@ -1,0 +1,15 @@
+# Entorno virtual de Python
+.venv/
+
+# Credenciales privadas
+.streamlit/secrets.toml
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Configuracion local
+.env
+
+# Scripts de diagnostico local
+test_conexion.py
